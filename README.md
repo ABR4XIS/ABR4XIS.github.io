@@ -17,7 +17,6 @@ GitHub 저장소 Settings → Pages → Build and deployment에서 **Deploy from
 - `index.html`: 소개, 자격과 대표 작업
 - `style.css`: 공통 스타일과 반응형 레이아웃
 - `writeups/*/index.html`: pwnable.kr 풀이 기록
-- `downloads/`: 공개 분석 코드
 - `assets/`: 분석 도식
 
 분석 내용과 이미지는 작성자의 기록입니다. 외부 프로젝트와 도구의 권리는 각 권리자에게 있습니다.
