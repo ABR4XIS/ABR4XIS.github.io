@@ -426,11 +426,9 @@ body :is(
 .featured-case .case-heading h3.case-id {
   margin: 0 0 8px;
   color: var(--accent);
-  text-align: center;
 }
 .featured-case .research-subtitle {
   margin: 0 0 24px;
-  text-align: center;
   font-size: clamp(17px, 1.6vw, 22px) !important;
   font-weight: 600;
   line-height: 1.45;
