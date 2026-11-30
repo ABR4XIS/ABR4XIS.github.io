@@ -392,7 +392,7 @@ summary>.disclosure-icon{justify-self:end;text-align:right}
 .intro-underline{text-decoration-line:underline;text-decoration-thickness:.055em;text-underline-offset:.13em;text-decoration-color:currentColor}
 
 /* v57 — align the lead project number with the first title line. */
-@media(min-width:641px){.featured-case .case-index{margin-top:63px}}
+@media(min-width:641px){.featured-case .case-index{margin-top:0}}
 
 /* v58 — one three-step type scale: metadata, body, and display. */
 :root{--type-small:12px;--type-body:16px;--type-display:44px}
