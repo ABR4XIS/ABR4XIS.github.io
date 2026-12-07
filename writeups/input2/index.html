@@ -1,4 +1,4 @@
-<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="이형민의 pwnable.kr input2 분석과 풀이 기록"><title>input2 — 이형민</title><link rel="stylesheet" href="../../style.css?v=68"></head><body><a class="skip" href="#writeup-body">본문으로 이동</a><header class="top"><a href="../../#writeups">← 분석 기록</a><span>이형민 / PWNABLE.KR</span><a href="https://github.com/ABR4XIS/pwnable-kr-notes/blob/main/notes/input2.md" target="_blank" rel="noopener noreferrer">GitHub 원문 ↗</a></header><main class="writeup-page"><header class="writeup-head"><p class="eyebrow">pwnable.kr / 2026.02</p><h1>input2</h1><p>바이너리 분석과 문제 풀이 기록</p></header><article class="writeup-body" id="writeup-body"><blockquote>
+<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="이형민의 pwnable.kr input2 분석과 풀이 기록"><title>input2 — 이형민</title><link rel="stylesheet" href="../../style.css?v=68"></head><body><a class="skip" href="#writeup-body">본문으로 이동</a><header class="top"><a href="../../#writeups">← 문제 풀이 목록</a><span>이형민 / PWNABLE.KR</span><a href="https://github.com/ABR4XIS/pwnable-kr-notes/blob/main/notes/input2.md" target="_blank" rel="noopener noreferrer">GitHub 원문 ↗</a></header><main class="writeup-page"><header class="writeup-head"><p class="eyebrow">pwnable.kr / 2026.02</p><h1>input2</h1><p>바이너리 분석과 문제 풀이 기록</p></header><article class="writeup-body" id="writeup-body"><blockquote>
 <p>엄마! 제 입력을 어떻게 컴퓨터에게 줄 수 있어요?</p>
 </blockquote>
 <h2>문제 개요</h2>
@@ -78,7 +78,7 @@ int main(int argc, char* argv[], char* envp[]){
         return 0;
 }
 </code></pre>
-<h2>설계 및 시나리오</h2>
+<h2>풀이 구상</h2>
 <h4>1. Program argument</h4>
 <p>우선 프로그램이 원격에 있으면 불편하므로 scp를 사용해 가져오겠습니다.</p>
 <pre><code>scp -P 2222 input2@pwnable.kr:/home/input2/input2 .
@@ -223,4 +223,4 @@ print(out.decode())
 <h2>익스플로잇</h2>
 <pre><code>input2@ubuntu:/tmp/faah$ vim exploit.py
 input2@ubuntu:/tmp/faah$ python3 exploit.py
-</code></pre></article><nav class="writeup-end"><a href="../../#writeups">← 전체 분석 기록</a><a href="#writeup-body">본문 위로 ↑</a></nav></main></body></html>
+</code></pre></article><nav class="writeup-end"><a href="../../#writeups">← 문제 풀이 목록</a><a href="#writeup-body">본문 처음으로 ↑</a></nav></main></body></html>

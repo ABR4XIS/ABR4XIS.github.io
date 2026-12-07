@@ -1,4 +1,4 @@
-<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="이형민의 pwnable.kr leg 분석과 풀이 기록"><title>leg — 이형민</title><link rel="stylesheet" href="../../style.css?v=68"></head><body><a class="skip" href="#writeup-body">본문으로 이동</a><header class="top"><a href="../../#writeups">← 분석 기록</a><span>이형민 / PWNABLE.KR</span><a href="https://github.com/ABR4XIS/pwnable-kr-notes/blob/main/notes/leg.md" target="_blank" rel="noopener noreferrer">GitHub 원문 ↗</a></header><main class="writeup-page"><header class="writeup-head"><p class="eyebrow">pwnable.kr / 2026.02</p><h1>leg</h1><p>바이너리 분석과 문제 풀이 기록</p></header><article class="writeup-body" id="writeup-body"><blockquote>
+<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="이형민의 pwnable.kr leg 분석과 풀이 기록"><title>leg — 이형민</title><link rel="stylesheet" href="../../style.css?v=68"></head><body><a class="skip" href="#writeup-body">본문으로 이동</a><header class="top"><a href="../../#writeups">← 문제 풀이 목록</a><span>이형민 / PWNABLE.KR</span><a href="https://github.com/ABR4XIS/pwnable-kr-notes/blob/main/notes/leg.md" target="_blank" rel="noopener noreferrer">GitHub 원문 ↗</a></header><main class="writeup-page"><header class="writeup-head"><p class="eyebrow">pwnable.kr / 2026.02</p><h1>leg</h1><p>바이너리 분석과 문제 풀이 기록</p></header><article class="writeup-body" id="writeup-body"><blockquote>
 <p>아빠가 ARM 아키텍처를 공부해야 한다고 하셨어요. 하지만 전 인텔 아키텍처를 알고 둘은 비슷할 거예요. 왜 귀찮게 ARM 아키텍처를 공부해요?</p>
 </blockquote>
 <p>Download : http://pwnable.kr/bin/leg.c</p>
@@ -130,7 +130,7 @@ Dump of assembler code for function key3:
 End of assembler dump.
 (gdb) 
 </code></pre>
-<h2>설계 및 시나리오</h2>
+<h2>풀이 구상</h2>
 <p>우선 소스들에 겉보기에는 반환값이 없으니 gdb disass를 봅시다..</p>
 <h4>사전 지식</h4>
 <p>우선 대부분의 함수에서 공통적으로 시작부분에 다음이 사용됩니다.</p>
@@ -176,4 +176,4 @@ pc를 r3으로 옮기네요! 4바이트 단위로 명령어가 쓰인 ARM 모드
 <p>$$
 8D0C_{16} + 8D80_{16} + 8CE4_{16} = 1A770_{16} \\
 1A770_{16} = 108400_{10}
-$$</p></article><nav class="writeup-end"><a href="../../#writeups">← 전체 분석 기록</a><a href="#writeup-body">본문 위로 ↑</a></nav></main></body></html>
+$$</p></article><nav class="writeup-end"><a href="../../#writeups">← 문제 풀이 목록</a><a href="#writeup-body">본문 처음으로 ↑</a></nav></main></body></html>
