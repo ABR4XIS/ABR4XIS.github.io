@@ -439,3 +439,15 @@ body :is(
 @media (max-width: 640px) {
   .featured-case .case-heading {grid-template-columns: minmax(0, 1fr);}
 }
+
+:is(.freal-case, .platform-case) .case-heading > div:last-child {
+  grid-column: 2 / -1;
+}
+:is(.freal-case, .platform-case) .case-index {
+  margin-top: 0;
+}
+@media (max-width: 640px) {
+  :is(.freal-case, .platform-case) .case-heading > div:last-child {
+    grid-column: 1 / -1;
+  }
+}
