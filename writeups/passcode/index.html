@@ -17,7 +17,7 @@
     Stripped:   No
 </code></pre>
 <h2>프로그램 분석</h2>
-<p>컴파일 warning이 있었다고 했었으니 컴파일 메세지를  봅시다..</p>
+<p>문제 설명에 컴파일 경고가 있었다고 해서 어떤 경고인지 먼저 확인했습니다.</p>
 <pre><code>(base) somonox@device:/mnt/c/Users/somonox/hacking$ gcc -m32 main.c
 main.c: In function ‘login’:
 main.c:9:17: warning: format ‘%d’ expects argument of type ‘int *’, but argument 2 has type ‘int’ [-Wformat=]
@@ -39,7 +39,7 @@ main.c:19:26: warning: implicit declaration of function ‘getegid’ [-Wimplici
    19 |                 setregid(getegid(), getegid());
       |
 </code></pre>
-<p>변수의 포인터가 아니라 변수 그 자체를 넣어버렸군요.. 하지만 이것만으로는 어떻게 exploit할지가 떠오르지 않습니다..</p>
+<p>변수의 포인터가 아니라 변수 그 자체를 넣어버렸군요.. 아직 이것만 보고는 어떻게 풀지 떠오르지 않았습니다.</p>
 <pre><code>#include &lt;stdio.h&gt;
 #include &lt;stdlib.h&gt;
 

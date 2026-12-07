@@ -10,7 +10,7 @@
 <li>files: <code>flag</code>, <code>leg</code>, <code>leg.c</code>, <code>leg.asm</code></li>
 </ul>
 <h2>프로그램 분석</h2>
-<p><code>key1</code>, <code>key2</code>, <code>key3</code>함수의 최종 반환 값들의 합을 구한 값과 입력을 비교하여 만약 같다면 값을 출력합니다.</p>
+<p><code>key1</code>, <code>key2</code>, <code>key3</code>의 반환값을 더해 입력과 비교합니다. 둘이 같으면 값을 출력합니다.</p>
 <pre><code>#include &lt;stdio.h&gt;
 #include &lt;fcntl.h&gt;
 int key1(){
@@ -131,7 +131,7 @@ End of assembler dump.
 (gdb) 
 </code></pre>
 <h2>풀이 구상</h2>
-<p>우선 소스들에 겉보기에는 반환값이 없으니 gdb disass를 봅시다..</p>
+<p>소스만 봐서는 반환값이 보이지 않아 gdb disass로 확인해 봤습니다.</p>
 <h4>사전 지식</h4>
 <p>우선 대부분의 함수에서 공통적으로 시작부분에 다음이 사용됩니다.</p>
 <pre><code>push    {r11}

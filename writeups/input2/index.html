@@ -8,7 +8,7 @@
 <li>files: <code>flag</code>, <code>input2</code>, <code>input2.c</code></li>
 </ul>
 <h2>프로그램 분석</h2>
-<p>프로그램 인자, 표준 입출력, 환경변수, 파일, 네트워크를 이용하여 사용자의 입력을 받고 모두 검증 성공하면 flag를 내주는 방식입니다. 파이썬을 사용해서 차근 차근 만족시키면 되겠군요.</p>
+<p>프로그램은 인자와 표준 입출력, 환경변수, 파일, 네트워크로 입력을 받습니다. 입력이 모두 검증을 통과하면 flag를 줍니다. 파이썬으로 조건을 하나씩 맞춰 보겠습니다.</p>
 <pre><code>#include &lt;stdio.h&gt;
 #include &lt;stdlib.h&gt;
 #include &lt;string.h&gt;
@@ -80,10 +80,10 @@ int main(int argc, char* argv[], char* envp[]){
 </code></pre>
 <h2>풀이 구상</h2>
 <h4>1. Program argument</h4>
-<p>우선 프로그램이 원격에 있으면 불편하므로 scp를 사용해 가져오겠습니다.</p>
+<p>원격에서만 프로그램을 확인하기는 불편해서 먼저 scp로 가져오겠습니다.</p>
 <pre><code>scp -P 2222 input2@pwnable.kr:/home/input2/input2 .
 </code></pre>
-<p>이런 종류의 문제를 푸는데 탁월한 파이썬 패키지인 <code>subprocess</code>를 이용하겠습니다. </p>
+<p>여기서는 파이썬의 <code>subprocess</code>를 쓰겠습니다. </p>
 <p>우선, 첫번째로 argument가 100개 여야합니다
 그리고 argc(argument count)는 자기 자신이 포함되므로, 99개의 인자가 들어가야겠죠. </p>
 <p>그리고 'A'번째의 argument는 <code>\x00</code>, 'B'번째의 argument는 <code>\x20\x0a\x0d</code>가 되어야합니다.</p>
